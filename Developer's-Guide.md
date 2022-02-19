@@ -91,8 +91,39 @@ Pull requests are how your project manager is able to tell that your work has be
 
 ### Blueprints
 ### C++
-#### Functions
+#### Classes
+A class name comment should appear before and after the class definition (in the .h) and before and after the definitions of the class's functions (in the .cpp). 
 
+```
+/* \/ ============ \/ *\
+|  \/ [Class Name] \/  |
+\* \/ ============ \/ */
+
+[Code]
+
+/* /\ ============ /\ *\
+|  /\ [Class Name] /\  |
+\* /\ ============ /\ */
+
+```
+
+A class comment should appear before the class definition.
+
+```
+/*
+ * [Class description - Should explain what this class is used for/does]
+ */
+```
+
+#### Structs
+A struct comment should appear before the struct definition.
+```
+/*
+ * [Struct description - should describe what information is stored in it and any special functionality it has]
+ */
+```
+
+#### Functions
 A function comment should appear before the declaration and the definition of a function. Use Javadoc formatting for all function comments. Add another @param for each parameter. Add @return if a value is returned.
 
 ```
