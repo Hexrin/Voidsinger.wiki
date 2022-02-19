@@ -1,7 +1,7 @@
 # Github
 
 ## Committing
-- Commit often. **Don't** wait until the end of the day to commit. Whenever you complete a sub-task, commit it. If you start work on different files, that is usually a sign that you should commit.
+- Commit often. *Don't* wait until the end of the day to commit. Whenever you complete a sub-task, commit it. If you start work on different files, that is usually a sign that you should commit.
 - Commit names should always be specific, meaningful, and include a past tense verb. Sentence case only.
   - Good Examples:
     - `Hawk AI aiming accuracy improved`
@@ -15,7 +15,7 @@
 - If your code does not compile prefix your commit with [Does not compile] Ex: `[Does not compile]Started work on cannon module`
 
 ## Branching
-- Create branches **Only** when starting work on a new issue. Each issue should have an associated branch with the same name.
+- Create branches *only* when starting work on a new issue. Each issue should have an associated branch with the same name.
 - Branch names should always be lower kebab case. Ex: `create-part-modules`
 - Avoid merging with any branch other than master.
 - Don't merge your branch into master without first creating a [pull request](https://github.com/Hexrin/Voidsinger/wiki/Developer's-Guide#pull-requests).
