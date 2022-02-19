@@ -87,6 +87,26 @@ Pull requests are how your project manager is able to tell that your work has be
 
 ## Variables
 
+## Objects
+
+### Classes
+
+#### Blueprint
+
+#### C++
+
+### Structures
+
+#### Blueprint
+
+#### C++
+
+### Enumes
+
+#### Blueprint
+
+#### C++
+
 ## Commenting
 
 ### Blueprints
