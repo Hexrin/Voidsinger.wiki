@@ -15,13 +15,17 @@
 - If your code does not compile prefix your commit with [Does not Compile]
 
 ## Branching
-
-### Branch Names
-
-### When to Branch
+- Create branches **Only** when stating work on a new issue. Each issue should have a associated branch with the same name.
+- Branch names should always be lower kebab case. Ex: `create-part-modules`
+- Avoid merging with any branch other than master.
+- Don't merge your branch into master without first creating a [pull request](https://github.com/Hexrin/Voidsinger/wiki/Developer's-Guide#pull-requests).
 
 ## Pull Requests
-
+Pull requests are how your project manger is able to tell that your work has been compleated and allows them to review your work and ensure it is up to standards.
+**Rules**
+- Always create a pull request when you want to merge your changes into master.
+- Never approve and merge your own pull request.
+- When you create a pull request add it as a linked pull request to the issue you were working on.
 
 ***
 
