@@ -99,7 +99,7 @@ Use Javadoc formatting for all function comments. Add another @param for each pa
 /*
  * [Function description - Say what the function does, not when this function is called]
  *
- * @param [Parameter Name] - [Parameter description - Describe why this is a parameter, and what the function uses this parameter for]
+ * @param [Parameter Name] - [Parameter description - Describe what this parameter is used for]
  * @param [Parameter 2 Name] - [Parameter 2 description]
  *
  * @return - [Return description - Describe what is returned, and occasionally how it can be used if that is not clear]
