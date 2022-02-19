@@ -81,11 +81,30 @@ Pull requests are how your project manager is able to tell that your work has be
 
 # Coding Standards
 
-## Commenting
-
 ## Functions
 
+[mabel suggestions: mention OutParam]
+
 ## Variables
+
+## Commenting
+
+### Blueprints
+### C++
+#### Functions
+
+Use Javadoc formatting for all function comments. Add another @param for each parameter. Add @return if a value is returned.
+
+```
+/*
+ * [Function description - Say what the function does, not when this function is called]
+ *
+ * @param [Parameter Name] - [Parameter description - Describe why this is a parameter, and what the function uses this parameter for]
+ * @param [Parameter 2 Name] - [Parameter 2 description]
+ *
+ * @return - [Return description - Describe what is returned, and occasionally how it can be used if that is not clear]
+ */
+```
 
 ## Best Practices
 
