@@ -1,7 +1,7 @@
 # Github
 
 ## Committing
-- Commit often. **Don't** wait until the end of the day to commit. Whenever you complete some sub-task commit it. If you start work on different files that is usually a sign that you should commit.
+- Commit often. **Don't** wait until the end of the day to commit. Whenever you complete a sub-task, commit it. If you start work on different files, that is usually a sign that you should commit.
 - Commit names should always be specific, meaningful, and include a past tense verb. Sentance case only.
   - Good Examples:
     - `Hawk AI aiming accuracy improved`
@@ -11,12 +11,12 @@
     - `Better aiming`
     - `ships now go crash`
     - `Fixed`
-- If the commit name does not fully explain the changes in a commit then add a commit description. Descriptions should be complete sentences.
+- If the commit name does not fully explain the changes in a commit, then add a commit description. Descriptions should be complete sentences.
 - If your code does not compile prefix your commit with [Does not Compile]
 
 ## Branching
 - Create branches **Only** when starting work on a new issue. Each issue should have an associated branch with the same name.
-- Branch names should always be lower kebab cases. Ex: `create-part-modules`
+- Branch names should always be lower kebab case. Ex: `create-part-modules`
 - Avoid merging with any branch other than master.
 - Don't merge your branch into master without first creating a [pull request](https://github.com/Hexrin/Voidsinger/wiki/Developer's-Guide#pull-requests).
 
@@ -25,7 +25,7 @@ Pull requests are how your project manager is able to tell that your work has be
 **Rules**
 - Always create a pull request when you want to merge your changes into master.
 - Never approve and merge your own pull request.
-- When you create a pull request add it as a linked pull request to the issue you were working on.
+- When you create a pull request, add it as a linked pull request to the issue you were working on.
 
 ***
 
