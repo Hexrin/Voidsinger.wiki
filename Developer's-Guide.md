@@ -65,6 +65,14 @@ Pull requests are how your project manager is able to tell that your work has be
 | Data Table | DT |
 | Curve Table | CT |
 
+### Sound Assets
+| File Type | Prefix |
+|--------|--------|
+| Wav file | W |
+| Metasound | MS |
+| Sound Class | SC |
+| Sound Mixer | SM |
+
 ## Hierarchy
 
 
