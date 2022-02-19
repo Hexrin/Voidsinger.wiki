@@ -2,26 +2,26 @@
 
 ## Committing
 - Commit often. **Don't** wait until the end of the day to commit. Whenever you complete some sub-task commit it. If you start work on different files that is usually a sign that you should commit.
-- Commit names should always be specific, meaningful, and include a verb. Title case only.
+- Commit names should always be specific, meaningful, and include a past tense verb. Title case only.
   - Good Examples:
-    - Hawk AI Aiming Accuracy Improved
-    - Collision Damage Implemented
-    - Ship Duplication Bug Fixed
+    - `Hawk AI Aiming Accuracy Improved`
+    - `Collision Damage Implemented`
+    - `Ship Duplication Bug Fixed`
   - Bad Examples:
-    - Better aiming
-    - ships now go crash
-    - Fixed
+    - `Better aiming`
+    - `ships now go crash`
+    - `Fixed`
 - If the commit name does not fully explain the changes in a commit then add a commit description. Descriptions should be complete sentences.
 - If your code does not compile prefix your commit with [Does not Compile]
 
 ## Branching
-- Create branches **Only** when stating work on a new issue. Each issue should have a associated branch with the same name.
-- Branch names should always be lower kebab case. Ex: `create-part-modules`
+- Create branches **Only** when starting work on a new issue. Each issue should have an associated branch with the same name.
+- Branch names should always be lower kebab cases. Ex: `create-part-modules`
 - Avoid merging with any branch other than master.
 - Don't merge your branch into master without first creating a [pull request](https://github.com/Hexrin/Voidsinger/wiki/Developer's-Guide#pull-requests).
 
 ## Pull Requests
-Pull requests are how your project manger is able to tell that your work has been compleated and allows them to review your work and ensure it is up to standards.
+Pull requests are how your project manager is able to tell that your work has been completed and allows them to review your work and ensure it is up to standards.
 **Rules**
 - Always create a pull request when you want to merge your changes into master.
 - Never approve and merge your own pull request.
