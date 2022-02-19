@@ -2,7 +2,7 @@
 
 ## Committing
 - Commit often. **Don't** wait until the end of the day to commit. Whenever you complete a sub-task, commit it. If you start work on different files, that is usually a sign that you should commit.
-- Commit names should always be specific, meaningful, and include a past tense verb. Sentance case only.
+- Commit names should always be specific, meaningful, and include a past tense verb. Sentence case only.
   - Good Examples:
     - `Hawk AI aiming accuracy improved`
     - `Collision damage implemented`
@@ -12,7 +12,7 @@
     - `ships now go crash`
     - `Fixed`
 - If the commit name does not fully explain the changes in a commit, then add a commit description. Descriptions should be complete sentences.
-- If your code does not compile prefix your commit with [Does not Compile]
+- If your code does not compile prefix your commit with [Does not compile] Ex: `[Does not compile]Started work on Cannon Module`
 
 ## Branching
 - Create branches **Only** when starting work on a new issue. Each issue should have an associated branch with the same name.
