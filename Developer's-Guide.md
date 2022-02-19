@@ -110,7 +110,7 @@ A function comment should appear before the declaration and the definition of a 
 Variable comments should appear where the variable is defined. Local variables should also have comments. 
 
 ```
-// [Variable description - Should describe what the variable stores, not what it does (in general)
+// [Variable description - Should describe what the variable stores, not what it does (in general)]
 ```
 
 ## Best Practices
