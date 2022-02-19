@@ -115,14 +115,6 @@ A class comment should appear before the class definition.
  */
 ```
 
-#### Structs
-A struct comment should appear before the struct definition.
-```
-/*
- * [Struct description - should describe what information is stored in it and any special functionality it has]
- */
-```
-
 #### Functions
 A function comment should appear before the declaration and the definition of a function. Use Javadoc formatting for all function comments. Add another @param for each parameter. Add @return if a value is returned.
 
@@ -143,6 +135,17 @@ Variable comments should appear where the variable is defined. Local variables s
 ```
 // [Variable description - Should describe what the variable stores, not what it does (in general)]
 ```
+
+#### Structs
+A struct comment should appear before the struct definition.
+```
+/*
+ * [Struct description - should describe what information is stored in it and any special functionality it has]
+ */
+```
+
+#### Enums
+An enum comment should appear before the enum definition.
 
 ## Best Practices
 
