@@ -12,7 +12,7 @@
     - `ships now go crash`
     - `Fixed`
 - If the commit name does not fully explain the changes in a commit, then add a commit description. Descriptions should be complete sentences.
-- If your code does not compile prefix your commit with [Does not compile] Ex: `[Does not compile]Started work on Cannon Module`
+- If your code does not compile prefix your commit with [Does not compile] Ex: `[Does not compile]Started work on cannon module`
 
 ## Branching
 - Create branches **Only** when starting work on a new issue. Each issue should have an associated branch with the same name.
