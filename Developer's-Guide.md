@@ -50,8 +50,8 @@ Pull requests are how your project manager is able to tell that your work has be
 |--------|--------|
 | Blueprint | BP |
 | Widget Blueprint | WBP |
-| Blueprint Function Library | FL |
-| Blueprint Macro Library | ML |
+| Blueprint Function Library | BFL |
+| Blueprint Macro Library | BML |
 | Blueprint Interface | BI |
 | Enum | E |
 | Structure | F |
