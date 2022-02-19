@@ -93,7 +93,7 @@ Pull requests are how your project manager is able to tell that your work has be
 ### C++
 #### Functions
 
-Use Javadoc formatting for all function comments. Add another @param for each parameter. Add @return if a value is returned.
+A function comment should appear before the declaration and the definition of a function. Use Javadoc formatting for all function comments. Add another @param for each parameter. Add @return if a value is returned.
 
 ```
 /*
@@ -104,6 +104,13 @@ Use Javadoc formatting for all function comments. Add another @param for each pa
  *
  * @return - [Return description - Describe what is returned]
  */
+```
+
+#### Variables
+Variable comments should appear where the variable is defined. Local variables should also have comments. 
+
+```
+// [Variable description - Should describe what the variable stores, not what it does (in general)
 ```
 
 ## Best Practices
