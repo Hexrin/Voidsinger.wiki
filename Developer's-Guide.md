@@ -68,10 +68,11 @@ Pull requests are how your project manager is able to tell that your work has be
 ### Sound Assets
 | File Type | Prefix |
 |--------|--------|
-| Wav file | W |
+| Wave | W |
 | Metasound | MS |
 | Sound Class | SC |
-| Sound Mixer | SM |
+| Sound Class Mix | SMX |
+| Sound Attenuation | SA |
 
 ## Hierarchy
 
