@@ -33,6 +33,38 @@ Pull requests are how your project manager is able to tell that your work has be
 
 ## Naming Conventions
 
+### Art Assets
+| File Type | Prefix |
+|--------|--------|
+| Texture | T |
+| Material | M |
+| Material Instance | MI |
+| Niagara Emitter | FXE |
+| Niagara System | FXS |
+| Niagara Function | FXF |
+| Static Mesh | SM |
+| Skeletal Mesh | SKM |
+
+### Code Assets
+| File Type | Prefix |
+|--------|--------|
+| Blueprint | BP |
+| Widget Blueprint | WBP |
+| Blueprint Function Library | FL |
+| Blueprint Macro Library | ML |
+| Blueprint Interface | BI |
+| Enum | E |
+| Structure | F |
+
+### Design Assets
+| File Type | Prefix |
+|--------|--------|
+| Data Asset | DA |
+| Part Data Asset | PDA |
+| Ship Data Asset | SDA |
+| Data Table | DT |
+| Curve Table | CT |
+
 ## Hierarchy
 
 
