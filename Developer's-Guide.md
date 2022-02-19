@@ -2,11 +2,11 @@
 
 ## Committing
 - Commit often. **Don't** wait until the end of the day to commit. Whenever you complete some sub-task commit it. If you start work on different files that is usually a sign that you should commit.
-- Commit names should always be specific, meaningful, and include a past tense verb. Title case only.
+- Commit names should always be specific, meaningful, and include a past tense verb. Sentance case only.
   - Good Examples:
-    - `Hawk AI Aiming Accuracy Improved`
-    - `Collision Damage Implemented`
-    - `Ship Duplication Bug Fixed`
+    - `Hawk AI aiming accuracy improved`
+    - `Collision damage implemented`
+    - `Ship duplication bug fixed`
   - Bad Examples:
     - `Better aiming`
     - `ships now go crash`
