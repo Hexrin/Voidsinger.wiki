@@ -1,10 +1,8 @@
-# Commenting Guide
+# Blueprint
 
-## Blueprint
+# C++
 
-## C++
-
-### Functions
+## Functions
 
 A function comment should appear before the declaration and the definition of a function. Use Javadoc formatting for all function comments. Add another @param for each parameter. Add @return if a value is returned. Use title case for the parameter names, and sentence case for the descriptions.
 
@@ -84,7 +82,7 @@ Variable comments should appear before the declaration of a variable. Local vari
 //[Description - Should describe what the variable stores, not how it is used (in general)]
 ```
 
-### Classes
+## Classes
 
 A class name comment should appear before and after the class definition (in the .h) and before and after the definitions of the class's functions (in the .cpp). Title case should be used in class name comments.
 
@@ -134,7 +132,7 @@ Typedef comments should appear above their definition.
 ///[Description - Explain what kind of information is stored by this type]
 ```
 
-### Structures
+## Structures
 
 A struct name comment should appear before and after the struct definition (including any hash functions).
 
@@ -159,7 +157,7 @@ A struct comment should appear before the struct definition.
  */
 ```
 
-### Enumerators 
+## Enumerators 
 
 An enum name comment should appear before and after the enum definition.
 
