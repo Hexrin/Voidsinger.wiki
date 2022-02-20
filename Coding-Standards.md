@@ -1,5 +1,7 @@
 # Coding Standards
 
+[Commenting Guide](https://github.com/Hexrin/Voidsinger/wiki/Commenting-Guide)
+
 ## Functions
 
 #### Blueprint
