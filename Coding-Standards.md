@@ -43,7 +43,7 @@ A brief code description should appear over any line of code longer than the scr
 Any large complicated segment of code obtaining a single value inside a chunk of logic should either be commented (sentence case should be used)
 
 ```
-//         |------------ [Description of this section] ---------------| + |-------- [Description of this other section] --------| 
+//         |------------ [Description of this section] ---------------|   |-------- [Description of this other section] --------| 
 ```
 
 or split up into variables.
