@@ -216,12 +216,6 @@ An enum comment should appear before the enum definition.
  */
 ```
 
-#### Blueprint
-
-#### C++
-
-
-
 ## Best Practices
 
 ### Encapulation
