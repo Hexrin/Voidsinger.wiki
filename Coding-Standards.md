@@ -10,27 +10,6 @@
 
 ### Classes
 
-#### Blueprint
-
-#### C++
-
-### Structures
-
-#### Blueprint
-
-#### C++
-
-### Enumes
-
-#### Blueprint
-
-#### C++
-
-## Commenting
-
-### Blueprints
-### C++
-#### Classes
 A class name comment should appear before and after the class definition (in the .h) and before and after the definitions of the class's functions (in the .cpp). 
 
 ```
@@ -53,6 +32,40 @@ A class comment should appear before the class definition.
  * [Class description - Should explain what this class is used for/does]
  */
 ```
+
+Category comments should appear before and after functions and variables that belong in that category. Use categories to organize functions and variables that work together to complete a certain task. An example could be Voidsong input management. If in the .h, a new access specifier should always be placed after a new category starts.
+
+```
+/* ------------------- *\     
+\* \/ Category Name \/ */  
+
+[Access Specifier (if in .h)]:
+[Code]                 
+
+/* /\ Category Name /\ *\     
+\* ------------------- */
+```
+
+#### Blueprint
+
+#### C++
+
+### Structures
+
+#### Blueprint
+
+#### C++
+
+### Enumes
+
+#### Blueprint
+
+#### C++
+
+## Commenting
+
+### Blueprints
+### C++
 
 #### Functions
 A function comment should appear before the declaration and the definition of a function. Use Javadoc formatting for all function comments. Add another @param for each parameter. Add @return if a value is returned.
