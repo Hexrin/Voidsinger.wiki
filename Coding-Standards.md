@@ -179,7 +179,7 @@ A struct comment should appear before the struct definition.
 
 ```
 /**
- * [Description - Explain what information is stored and any special functionality ]
+ * [Description - Explain what information is stored and any special functionality]
  */
 ```
 
