@@ -1,8 +1,8 @@
 # Commenting Guide
 
-##Blueprint
+## Blueprint
 
-##C++
+## C++
 
 ### Functions
 
