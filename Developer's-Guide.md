@@ -32,6 +32,20 @@ Pull requests are how your project manager is able to tell that your work has be
 # File System
 
 ## Naming Conventions
+All assets should follow one of the following naming conventions:
+
+* `[Prefix]_[Feature Name]`
+* `[Prefix]_[Feature Name]_[Asset Name]`
+* `[Prefix]_[Feature Name]_[Asset Name]_[Asset Number]`
+
+Examples:
+
+* `T_Cannon_Barrel`
+* `T_Background_Star_1`
+* `PDA_Cannon`
+* `BP_EnemySpawner`
+* `BB_Hawk`
+* `BP_Task_LookAtPlayer`
 
 ### Art Assets
 | File Type | Prefix |
