@@ -94,7 +94,7 @@ If the player moves away from the Vulture, the AI will continue to fire at the p
 
 If the player moves closer to the Vulture (which should be suicidal), the Vulture will not move at all, even if the player collides with them.
 
-**# Shop Functionality**
+# **Shop Functionality**
 
 
 Objective? (How to encourage to build ships and play with the systematic mechanics)
