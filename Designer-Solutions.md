@@ -53,6 +53,50 @@ Star system functionality
 * See ship amounts above
 * Void songs are unlocked by specific events (See Voidsongs)
 
+## **Enemy AI (From BackLog)**
+Currently, we have AI designed for 3 enemy ship types;
+The Fly
+The Hawk
+The Vulture
+
+Each type will act differently and can be tackled in a variety of different ways.
+
+Fly
+This AI will focus on mobility and agility
+
+To find a player that is out of the line of sight, the Fly AI will begin to move in a spiral pattern from its current point for 8 seconds, in which they will stop, then make the same motion again, in the opposite direction
+
+When the AI has spotted a player, the Fly will begin to circle the player in a large radius (around 8 p.s, or player ships) and slow down every 15 seconds to fire at the player, before continuing the route.
+
+If the player begins to move, the Fly will follow in the same circular pattern around the players, doing its best to maintain the radius. It will also it 5 seconds will choose a random direction to move in and move that way for 1 second.
+
+The Fly will do its best to maintain the 8 p.s radius away from the player, even if the player gets closer to the Fly.
+
+Hawk
+This AI will be a middle ground between Flies and Vultures.
+
+To find the player, the Hawk AI will follow other AIs in a straight line, making sure to keep a small distance away to avoid collisions (4 p.s)
+
+When the AI has spotted a player, the Hawk will slowly circle the player and fire at them every two seconds a moderate distance away (6 p.s)
+
+When the player is out of range, the Hawk will stop at its current point and follow the player in a straight line until it reaches the nearest point of the radius surrounding the player. It will still fire at the player until they are a large distance away (10 p.s).
+
+When the player moves closer to the AI, the Hawk will begin to move back to maintain the 6 p.s distance.
+
+Vulture
+This AI will focus on raw stopping power.
+
+In order to find the player, the AI will follow the closest AI ship in a straight line, maintaining a moderate distance to avoid collisions (6 p.s)
+
+When the Vulture has found the player, the AI will stop at the nearest point at a close circle around the player, and begin to fire at the player as often as possible.
+
+If the player moves away from the Vulture, the AI will continue to fire at the player while slowly following them. If the player reaches a large distance away (10 p.s), the Vulture will stop firing and follow the player as fast as possible until it reaches the nearest point on the radius once again.
+
+If the player moves closer to the Vulture (which should be suicidal), the Vulture will not move at all, even if the player collides with them.
+
+**# Shop Functionality**
+
+
 Objective? (How to encourage to build ships and play with the systematic mechanics)
 Ship functionality?
 Starsystem differences?
