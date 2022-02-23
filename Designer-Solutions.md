@@ -1,9 +1,9 @@
-# **#Intro**
+# Intro
 Here is Designer Solutions, in this page we will solve the arbitrary issues the game has.
 To see how to solve issues see the [Designer Guide Wiki Page](https://github.com/Hexrin/Voidsinger/wiki/Designer-Guide) 
 
 
-# ****# Progression System (From Backlog)**
+#  Progression System (From Backlog)
 Progression is based on the core gameplay loop of expansion. The more the player progress by getting better ship parts, newer ship parts, better voidsongs, and more recourses. The overall objective goal is to get the most powerful ship as possible.
 
 Pixels
