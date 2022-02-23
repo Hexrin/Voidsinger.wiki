@@ -1,10 +1,10 @@
-**Designer Roles:**
+# **Designer Roles:**
 * Our job is to fix the structural arbitrary issues that Void singer has.
 * You have to define what is specifically going to artists and programmers. Our job is to fix there's is to implement.
 * We are in charge of playtesting. We need to find play testers for a fresh perspective or play ourselves to see more about what works and what doesn't 
 
 
-**What to do:**
+# **What to do:**
 1. Follow tasks in Projects folder. There you will find what exact design challenges they have. 
 2. When selecting an issue in the projects area, you must assign yourself to the issue.
 3. Once assigned to task, you must create a new sub page in the wiki with what problem you are solving
@@ -12,7 +12,7 @@
 5. Once you finish a task, relay the information to Liam or Savannah.
 6. Repeat.
 
-**How to Create an Issue:**
+### **How to Create an Issue:**
 1. Go to the [Issues](https://github.com/Hexrin/Voidsinger/issues) page
 2. Once on the new issue page, create a new issue
 3. Once the issue has been created you must create an issue title, description, checklist, role tags
