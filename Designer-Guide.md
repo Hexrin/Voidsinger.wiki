@@ -12,3 +12,5 @@
 5. Once you finish a task, relay the information to Liam or Savannah.
 6. Repeat.
 
+How to Create an Issue:
+1. Go to the [Issues](https://github.com/Hexrin/Voidsinger/issues) page
