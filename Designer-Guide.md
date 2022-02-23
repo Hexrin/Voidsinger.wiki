@@ -18,7 +18,7 @@
 3. Once the issue has been created you must create an issue title, description, checklist, role tags
 4. Once you created the issue put it in what specific project its needed for.
 
-How to complete a Project Issue:
+### **How to complete a Project Issue:**
 1. Go to [Design Project](https://github.com/Hexrin/Voidsinger/projects/15)
 2. Find what issue has the highest priority and assign yourself to it.
 3. Go back the Wiki page and create/add your solution to the issue to a wiki.
