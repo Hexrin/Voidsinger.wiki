@@ -1,3 +1,8 @@
+# General Rules
+
+* **Encapsulation** - Only mark a function as `public` or `protected` if absolutely necessary.
+* **Success boolean** - If a function can fail at its task it should always return a bool indicating its sucess. If it returns othe values they should be pa
+
 # Names
 All functions and events perform some form of action, whether it's getting info, calculating data, or causing something to explode. Therefore, all functions should start with verbs. They should be worded in the present tense whenever possible. They should be specific as to what they are doing but not include unnecessary context.
 
