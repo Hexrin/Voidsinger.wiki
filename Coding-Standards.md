@@ -1,16 +1,11 @@
-[Commenting Guide](https://github.com/Hexrin/Voidsinger/wiki/Commenting-Guide)
+## [Commenting Guide](https://github.com/Hexrin/Voidsinger/wiki/Commenting-Guide)
 
-## Functions
+# Functions
 
-#### Blueprint
+## Commenting
 
-#### C++
-
-[mabel suggestions: mention OutParam]
-
-**Commenting**
-
-A function comment should appear before the declaration and the definition of a function. Use Javadoc formatting for all function comments. Add another @param for each parameter. Add @return if a value is returned. Use title case for the parameter names, and sentence case for the descriptions.
+### Function Descriptions
+A function comment should appear before the declaration and the definition of a function. Use Javadoc formatting for all function comments. Add a @param for each parameter. Add @return if a value is returned. Use title case for the parameter names, and descriptions should be complete sentences.
 
 ```
 /*
@@ -23,37 +18,30 @@ A function comment should appear before the declaration and the definition of a 
  */
 ```
 
-A function overload comment should appear before and after the overloaded functions. Title case should be used.
+### Overload Comments
+A function overload comment should appear before and after the overloaded functions. The comment should be the same as the function name. 
+Ex:
 
 ```
-// \/ [Function Name] \/ /
+// \/ MyFunction \/ //
 
-[Function Overload 1]
-[Functions Overload 2]
+void MyFunction(float Param1, bool bParam2);
+void MyFunction(FVector Param3);
 
-// /\ Function Name /\ /
+// /\ MyFunction  /\ //
 ```
 
-A brief code description should appear over any line of code longer than the screen at 100% zoom or when it seems helpful. Sentence case should be used.
+### Long Line Comments
+A brief code description should appear over any line of code longer than the screen at 100% zoom or when it seems helpful. Descriptions should be complete sentences.
 
 ```
-// [Description - Should briefly explain the logic]
+// [Briefly explain the logic]
+MyVar = bMyBool ? MyOtherVar - (MyVar * MyVar).MyFunction(MyOtherOtherVar) : FMath::Max(MyOtherVar, 0.f);
 ```
 
-Any large complicated segment of code obtaining a single value inside a chunk of logic should either be commented (sentence case should be used)
-
-```
-//         |------------ [Description of this section] ---------------|   |-------- [Description of this other section] --------| 
-```
-
-or split up into variables.
-
-```
-VarType ThisSection = blah
-VarType ThisOtherSection = blahblah
-```
-
-As an example, you could do
+### Complex Getter Comments
+Any large complicated segment of code obtaining a single value inside a chunk of logic should either be commented. Sentence case should be used.
+Ex:
 
 ```
 //         |-------------------------------------- Get a variable ----------------------------------| + |-------- Get other function info --------| 
@@ -68,6 +56,7 @@ float GetOtherFunctionInfo = AObjectVariable->MyOtherFunction(AVarable);
 MyFunction(GetAVariable + GetOtherFunctionInfo);
 ```
 
+### Logic Chunk Comment
 Any block of code working on a single thing that is longer than around half the screen should have a comment explaining what the code is doing. Sentence case should be used.
 
 ```
@@ -80,13 +69,13 @@ Any block of code working on a single thing that is longer than around half the 
 // /\ [Code description] /\ /
 ```
 
-## Variables
+# Variables
 
-#### Blueprint
+## Blueprint
 
-#### C++
+## C++
 
-**Commenting**
+## Commenting
 
 Variable comments should appear before the declaration of a variable. Local variables should also be commented. Sentence case should be used.
 
@@ -215,11 +204,3 @@ An enum comment should appear before the enum definition.
  * [Description - Should explain what information the enum carries]
  */
 ```
-
-## Best Practices
-
-### Encapulation
-
-### Hard Coding
-
-### Blueprint or C++
