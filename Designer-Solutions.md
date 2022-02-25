@@ -96,6 +96,19 @@ If the player moves closer to the Vulture (which should be suicidal), the Vultur
 
 # **Shop Functionality**
 
+A shop star ship is a core mechanic in the loot based progression system we have. Figure out the functionality of how they work.
+
+ What is a shop?
+A shop is a star ship that's passive. Within the star ship you are able to buy ship parts and their upgrades. Shops are a key mechanic of progression and are the main way players are incentives to explore and use the combat systems put in place in the game
+Upgrades act similarly to blueprints as in you buy it and now you are able to put it on your ship.
+
+ What happens when you attack a shop?
+ What does the shop look like in the map?
+ What does the Shop Ai look like?
+ How do the players know the shop is different from a enemy ship?
+ What does the shop UI look like?
+ What would programmers need to do to implement this?
+ What would artists need to do to implement this?
 
 Objective? (How to encourage to build ships and play with the systematic mechanics)
 Ship functionality?
