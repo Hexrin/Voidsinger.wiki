@@ -12,6 +12,8 @@ Variable names are critical as good variable names can make code much more reada
 
 For normal variables i.e. int, float, UObject*, TSubclassOf, variable names should always be singular.
 
+For boolean variables, variable names should be adjectives or statements prefixed by `b`.
+
 For list-type variables i.e. TArray, TSet, TSparseArray, variable names should always be plural.
 
 For pair-type variables i.e. TPair, TTupple, variable names should be formatted as follows: `[Singular Key Noun]To[Singular Value Noun]`
@@ -24,6 +26,7 @@ For variables declared as an iterator for a for each loop, variable names should
 
 * `int NumberOfPlayers;`
 * `float ThrustForce;`
+* `bool b
 * `TArray<AActor*> AimTargets;`
 * `for(AActor* EachAimTarget : AimTargets)`
 * `TMap<APlayerController*, int> PlayersToScores;`
