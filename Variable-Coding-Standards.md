@@ -16,9 +16,11 @@ For boolean variables, variable names should be adjectives prefixed by `b`.
 
 For list-type variables i.e. TArray, TSet, TSparseArray, variable names should always be plural.
 
-For pair-type variables i.e. TPair, TTupple, variable names should be formatted as follows: `[Singular Key Noun]To[Singular Value Noun]`
+For pair-type variables i.e. TPair, TTupple, variable names should be formatted as follows: 
+`[Singular Key Noun]To[Singular Value Noun]`
 
-For map-type variables i.e. TMap, TGridMap, variable names should be formatted as follows: `[Plural Key Noun]To[Pural Value Noun]`
+For map-type variables i.e. TMap, TGridMap, variable names should be formatted as follows: 
+`[Plural Key Noun]To[Pural Value Noun]`
 
 For variables declared as an iterator for a for each loop, variable names should be the same as the thing they are iterating though, minus plurality, prefixed by `Each`.
 
