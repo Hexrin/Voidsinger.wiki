@@ -7,7 +7,7 @@
 # Names
 All functions and events perform some form of action, whether it's getting info, calculating data, or causing something to explode. Therefore, all functions should start with verbs. They should be worded in the present tense whenever possible. They should be specific as to what they are doing but not include unnecessary context. 
 
-Parameters are variables and should follow variable naming conventions.
+Parameters are variables and should follow [variable naming conventions](https://github.com/Hexrin/Voidsinger/wiki/Variable-Coding-Standards#names).
 
 Good function name examples:
 
