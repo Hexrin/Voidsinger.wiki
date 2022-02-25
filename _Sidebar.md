@@ -9,3 +9,5 @@
 ### [Classes(WIP)](https://github.com/Hexrin/Voidsinger/wiki/Class-Coding-Standards)
 
 ## [Designer's Guide](https://github.com/Hexrin/Voidsinger/wiki/Designer's-Guide)
+
+## Artist's Guide
