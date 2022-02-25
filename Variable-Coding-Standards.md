@@ -1,7 +1,10 @@
 # Good Practices
 
-* **Encapsulation** - `public` variables should be avoided when possible. In most cases, public variables are a sign of spaghetti code and poor encapsulation. If a variable should not either be set or read from outside its class or has restrictions on what values it can have it should be marked as private, and functions should e used for changing its values.
+* **Encapsulation** - Variables that are `public` should be avoided when possible. In most cases, public variables are a sign of spaghetti code and poor encapsulation. If a variable should not either be set or read from outside its class or has restrictions on what values it can have it should be marked as private, and functions should e used for changing its values.
 * **Const** - Variables should be marked as const if possible, but many unreal functions do on accept const variables. 
+* **UPROPERTY** - Variables should always be marked as UPROPERTYs if possible.
+  * **Categories** - Variables that are visible in the editor or blueprint should always have a category. Sub-categories should be used.
+  * **Value Clamps** - If a variable is `EditAnywhere`, `EditDefaultsOnly`, or `EditInstanceOnly` and has minimum or maximum values it should be given a respective `ClampMin` or `ClampMax` meta tag.
 
 # Names
 
