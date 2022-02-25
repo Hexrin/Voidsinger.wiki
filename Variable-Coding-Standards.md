@@ -1,3 +1,7 @@
+# Good Practices
+
+* **Encapsulation** - `public` variables should be avoided when possible. In most cases, public variables are a sign of spaghetti code and poor encapsulation. If a variable should not either be set or read from outside its class or has restrictions on what values it can have it should be marked as private, and functions should e used for changing its values.
+
 # Names
 
 Variable names are critical as good variable names can make code much more readable and eliminates the need for some comments elsewhere in the code. Variables should always be nouns that describe what the variable is storing, though, nouns with irregular plurals (Like data or sheep) should be avoided if possible. They should be clear, specific, and concise. Always use pascal case.
@@ -32,7 +36,7 @@ For variables declared as an iterator for a for each loop, variable names should
 
 # Commenting
 
-All variables should have comments describing what they store. These comments should avoid mentioning how the variable is used in logic. Comments should be a complete sentences.
+All variables (including local variables) should have comments describing what they store. These comments should avoid mentioning how the variable is used in logic. Comments should be a complete sentences.
 
 ```
 //[Description]
