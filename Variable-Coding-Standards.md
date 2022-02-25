@@ -1,6 +1,7 @@
 # Good Practices
 
 * **Encapsulation** - `public` variables should be avoided when possible. In most cases, public variables are a sign of spaghetti code and poor encapsulation. If a variable should not either be set or read from outside its class or has restrictions on what values it can have it should be marked as private, and functions should e used for changing its values.
+* **Const** - Variables should be marked as const if possible, but many unreal functions do on accept const variables. 
 
 # Names
 
