@@ -8,11 +8,11 @@
 
 # Names
 
-Variable names are critical as good variable names can make code much more readable and eliminates the need for some comments elsewhere in the code. Variables should always be nouns that describe what the variable is storing, though, nouns with irregular plurals (Like data or sheep) should be avoided if possible. They should be clear, specific, and concise. Always use pascal case.
+Variable names are critical as good variable names can make code much more readable and eliminate the need for some comments elsewhere in the code. Variables should always be nouns (except bools which are adjectives) that describe what the variable is storing, though, nouns with irregular plurals (Like data or sheep) should be avoided if possible. They should be clear, specific, and concise. Always use pascal case.
 
 For normal variables i.e. int, float, UObject*, TSubclassOf, variable names should always be singular.
 
-For boolean variables, variable names should be adjectives or statements prefixed by `b`.
+For boolean variables, variable names should be adjectives prefixed by `b`.
 
 For list-type variables i.e. TArray, TSet, TSparseArray, variable names should always be plural.
 
@@ -26,7 +26,7 @@ For variables declared as an iterator for a for each loop, variable names should
 
 * `int NumberOfPlayers;`
 * `float ThrustForce;`
-* `bool b
+* `bool bDead;`
 * `TArray<AActor*> AimTargets;`
 * `for(AActor* EachAimTarget : AimTargets)`
 * `TMap<APlayerController*, int> PlayersToScores;`
@@ -34,8 +34,9 @@ For variables declared as an iterator for a for each loop, variable names should
 
 ### Bad Examples:
 
-* `int Players;` - int is a sinugalr type, and it is unclear what an integer player is.
-* `float Force;` - it is too ambiguous.
+* `int Players;` - `int` is a sinugalr type, and it is unclear what an integer player is.
+* `float Force;` - It is too ambiguous.
+* `bool IsDead` - Does not have the `b` prefix. "Is" is a verb.
 * `TArray<AActor*> AimTarget;` - TArray names should be plural.
 * `for(AActor* TargetElement : AimTargets)` - Does not follow the for each iterator naming convention.
 * `TMap<APlayerController*, int> PlayerScores;` - Name dose not indicate that the variable is a map.
