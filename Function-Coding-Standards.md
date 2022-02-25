@@ -1,12 +1,15 @@
 # General Rules
 
-* **Encapsulation** - Only mark a function as `public` or `protected` if absolutely necessary.
-* **Success boolean** - If a function can fail at its task it should always return a bool indicating its sucess. If it returns othe values they should be pa
+* **Encapsulation** - Only mark a function as `public` or `protected` if absolutely necessary. This helps keep classes self-contained and the logic easy to change.
+* **Const** - Always mark a function as const if the logic permits. This can dramatically increase performance.
+* **Success boolean** - If a function can fail at its task it should always return a bool indicating its success. If it returns other values they should be pass-by-references.
 
 # Names
-All functions and events perform some form of action, whether it's getting info, calculating data, or causing something to explode. Therefore, all functions should start with verbs. They should be worded in the present tense whenever possible. They should be specific as to what they are doing but not include unnecessary context.
+All functions and events perform some form of action, whether it's getting info, calculating data, or causing something to explode. Therefore, all functions should start with verbs. They should be worded in the present tense whenever possible. They should be specific as to what they are doing but not include unnecessary context. 
 
-Good examples:
+Parameters are variables and should follow variable naming conventions.
+
+Good function name examples:
 
 * `Fire` - Good example if in a Character / Weapon class, as it has context. Bad if in a Barrel / Grass / any ambiguous class.
 * `Jump` - Good example if in a Character class, otherwise, needs context.
@@ -16,7 +19,7 @@ Good examples:
 * `EnableBigHeadMode`
 * `IsEnemy` - "Is" is a verb.
 
-Bad examples:
+Bad function name examples:
 
 * `UpdateTransforms` - Update how?
 * `ExplodeExplosiveBarrel` - Bad if on the explosive barrel class.
