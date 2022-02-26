@@ -19,7 +19,7 @@ For pair-type variables i.e. TPair, TTupple, variable names should be formatted 
 `[Singular Key Noun]To[Singular Value Noun]`
 
 For map-type variables i.e. TMap, TGridMap, variable names should be formatted as follows: 
-`[Plural Key Noun]To[Pural Value Noun]`
+`[Plural Key Noun]To[Plural Value Noun]`
 
 For variables declared as an iterator for a for each loop, variable names should be the same as the thing they are iterating though, minus plurality, prefixed by `Each`.
 
