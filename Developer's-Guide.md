@@ -47,7 +47,7 @@ Examples:
 * `BB_Hawk`
 * `BP_Task_LookAtPlayer`
 
-### Art Assets
+| ### Art Assets |
 | File Type | Prefix |
 |--------|--------|
 | Texture | T |
@@ -58,8 +58,7 @@ Examples:
 | Niagara Function | FXF |
 | Static Mesh | SM |
 | Skeletal Mesh | SKM |
-
-### Code Assets
+| ### Code Assets |
 | File Type | Prefix |
 |--------|--------|
 | Blueprint | BP |
@@ -69,8 +68,7 @@ Examples:
 | Blueprint Interface | BI |
 | Enum | E |
 | Structure | F |
-
-### Design Assets
+| ### Design Assets |
 | File Type | Prefix |
 |--------|--------|
 | Data Asset | DA |
@@ -79,7 +77,7 @@ Examples:
 | Data Table | DT |
 | Curve Table | CT |
 
-### Sound Assets
+| ### Sound Assets |
 | File Type | Prefix |
 |--------|--------|
 | Wave | W |
