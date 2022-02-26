@@ -91,11 +91,11 @@ MyFunction(GetAVariable + GetOtherFunctionInfo);
 Any block of code working on a single thing that is longer than around half the screen should have a comment explaining what the code is doing. Sentence case should be used.
 
 ```
-// \/ [Code description - Should be brief] \/ /
+// \/ [Code description - Should be brief] \/ //
 
 [Code]
 [More code]
 [Even more code]
 
-// /\ [Code description] /\ /
+// /\ [Code description] /\ //
 ```
