@@ -1,6 +1,6 @@
 # General Rules
 
-* **Avoid Nested Typedefs** - Nested typedefs i.e. a typedef of a typedef should be avoided if possible. They made coed extremely hard to read.
+* **Avoid Nested Typedefs** - Nested typedefs i.e. a typedef of a typedef should be avoided if possible. They make code extremely hard to read.
 * **UObject Inheritance** - Classes should almost always derive from `UObject` as this allows for Unreal to handle garbage collection and allows the class to interface with the editor, blueprints, and many other features.
 * **Use Forward Declarations** - In a `.h` file always use a forward declaration when possible. This improves compile times and reduces dependencies.
 * **Minimise Includes** - If it is possible to make it so that a type does require an include of another, then do so. Large numbers of includes are often a sign of spaghetti code and broken encapsulation.
