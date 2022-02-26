@@ -142,3 +142,12 @@ Any block of code working on a single thing that is longer than around half the 
 
 // /\ [Code description] /\ //
 ```
+
+# Variables
+
+All variables (including local variables) should have comments describing what they store. These comments should avoid mentioning how the variable is used in logic. Comments should be complete sentences.
+
+```
+//[Description]
+int MyInt{ 0 };
+```
