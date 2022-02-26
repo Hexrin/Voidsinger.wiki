@@ -48,8 +48,8 @@ Examples:
 * `BP_Task_LookAtPlayer`
 
 | **Art Assets** | ----- | **Code Assets** | ----- | **Design Assets** | ----- | **Sound Assets** |
-|--------|--------|--------|--------|--------|--------|--------|
-| File Type | Prefix | File Type | Prefix | File Type | Prefix | File Type | Prefix |
+|--------|--------|--------|--------|--------|--------|--------|--------|
+| # File Type | # Prefix | # File Type | # Prefix | # File Type | # Prefix | # File Type | # Prefix |
 | Texture | T | Blueprint | BP | Data Asset | DA | Wave | W |
 | Material | M | Widget Blueprint | WBP | Part Data Asset | PDA | Metasound | MS |
 | Material Instance | MI | Blueprint Function Library | BFL | Ship Data Asset | SDA | Sound Class | SC |
