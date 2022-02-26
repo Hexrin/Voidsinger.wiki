@@ -47,44 +47,17 @@ Examples:
 * `BB_Hawk`
 * `BP_Task_LookAtPlayer`
 
-| File Type | Prefix |
-|--------|--------|
-| **Art Assets** |
-| Texture | T |
-| Material | M |
-| Material Instance | MI |
-| Niagara Emitter | FXE |
-| Niagara System | FXS |
-| Niagara Function | FXF |
-| Static Mesh | SM |
-| Skeletal Mesh | SKM |
-|--------|--------|
-| **Code Assets** |
-|--------|--------|
-| Blueprint | BP |
-| Widget Blueprint | WBP |
-| Blueprint Function Library | BFL |
-| Blueprint Macro Library | BML |
-| Blueprint Interface | BI |
-| Enum | E |
-| Structure | F |
-|--------|--------|
-| **Design Assets** |
-|--------|--------|
-| Data Asset | DA |
-| Part Data Asset | PDA |
-| Ship Data Asset | SDA |
-| Data Table | DT |
-| Curve Table | CT |
-|--------|--------|
-| **Sound Assets** |
-|--------|--------|
-| Wave | W |
-| Metasound | MS |
-| Sound Class | SC |
-| Sound Class Mix | SMX |
-| Sound Attenuation | SA |
-|--------|--------|
+| **Art Assets** | ----- | **Code Assets** | ----- | **Design Assets** | ----- | **Sound Assets** |
+|--------|--------|--------|--------|--------|--------|--------|
+| File Type | Prefix | File Type | Prefix | File Type | Prefix | File Type | Prefix |
+| Texture | T | Blueprint | BP | Data Asset | DA | Wave | W |
+| Material | M | Widget Blueprint | WBP | Part Data Asset | PDA | Metasound | MS |
+| Material Instance | MI | Blueprint Function Library | BFL | Ship Data Asset | SDA | Sound Class | SC |
+| Niagara Emitter | FXE | Blueprint Macro Library | BML | Data Table | DT | Sound Class Mix | SMX |
+| Niagara System | FXS | Blueprint Interface | BI | Curve Table | CT | Sound Attenuation | SA |
+| Niagara Function | FXF | Enum | E | ----- | ----- | ----- | ----- |
+| Static Mesh | SM | Structure | F | ----- | ----- | ----- | ----- |
+| Skeletal Mesh | SKM | ----- | ----- | ----- | ----- | ----- | ----- |
 
 ## Hierarchy
 
