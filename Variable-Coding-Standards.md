@@ -47,7 +47,7 @@ For variables declared as an iterator for a for each loop, variable names should
 
 # Commenting
 
-All variables (including local variables) should have comments describing what they store. These comments should avoid mentioning how the variable is used in logic. Comments should be a complete sentences.
+All variables (including local variables) should have comments describing what they store. These comments should avoid mentioning how the variable is used in logic. Comments should be complete sentences.
 
 ```
 //[Description]
