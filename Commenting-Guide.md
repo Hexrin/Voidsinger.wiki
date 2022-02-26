@@ -73,3 +73,72 @@ private:
    /* /\ My Category /\ *\     
    \* ----------------- */
 ```
+
+# Functions
+
+For more on commenting see [Commenting Standards](https://github.com/Hexrin/Voidsinger/wiki/Commenting-Guide)
+
+## Function Descriptions
+A function comment should appear before the declaration and the definition of a function. Use Javadoc formatting for all function comments. Add a @param for each parameter. Add @return if a value is returned. Use title case for the parameter names, and descriptions should be complete sentences.
+
+```
+/*
+ * [Function description - Say what the function does, not when this function is called]
+ *
+ * @param [Parameter Name] - [Parameter description - Describe what this parameter is used for]
+ * @param [Parameter 2 Name] - [Parameter 2 description]
+ *
+ * @return - [Return description - Describe what is returned]
+ */
+```
+
+## Overload Comments
+A function overload comment should appear before and after the overloaded functions. The comment should be the same as the function name. 
+Ex:
+
+```
+// \/ MyFunction \/ //
+
+void MyFunction(float Param1, bool bParam2);
+void MyFunction(FVector Param3);
+
+// /\ MyFunction  /\ //
+```
+
+## Long Line Comments
+A brief code description should appear over any line of code longer than the screen at 100% zoom or when it seems helpful. Descriptions should be complete sentences.
+
+```
+// [Briefly explain the logic]
+MyVar = bMyBool ? MyOtherVar - (MyVar * MyVar).MyFunction(MyOtherOtherVar) : FMath::Max(MyOtherVar, 0.f);
+```
+
+## Complex Getter Comments
+Any large complicated segment of code obtaining a single value inside a chunk of logic should either be commented. Sentence case should be used.
+Ex:
+
+```
+//         |-------------------------------------- Get a variable ----------------------------------| + |-------- Get other function info --------| 
+MyFunction(Cast<AGameModeClass>(UGameplayStatstics::GetGameMode())->GetAnActor()->GetAFloatVariable() + AObjectVariable->MyOtherFunction(AVarable));
+```
+
+or 
+
+```
+float GetAVariable = Cast<AGameModeClass>(UGameplayStatstics::GetGameMode())->GetAnActor()->GetAFloatVariable();
+float GetOtherFunctionInfo = AObjectVariable->MyOtherFunction(AVarable);
+MyFunction(GetAVariable + GetOtherFunctionInfo);
+```
+
+### Logic Chunk Comment
+Any block of code working on a single thing that is longer than around half the screen should have a comment explaining what the code is doing. Sentence case should be used.
+
+```
+// \/ [Code description - Should be brief] \/ //
+
+[Code]
+[More code]
+[Even more code]
+
+// /\ [Code description] /\ //
+```
