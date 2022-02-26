@@ -9,16 +9,18 @@
 
 Variable names are critical as good variable names can make code much more readable and eliminate the need for some comments elsewhere in the code. Variables should always be nouns (except bools which are adjectives) that describe what the variable is storing. Nouns with irregular plurals (Like data or sheep) should be avoided if possible. They should be clear, specific, and concise. Always use pascal case.
 
-For normal variables i.e. int, float, UObject*, TSubclassOf, variable names should always be singular.
+For normal variables i.e. `int`, `float`, `UObject*`, `TSubclassOf`, variable names should always be singular.
+
+For bitmask variables i.e. an `int` with the `Bitmask` specifier, variable names should be singular and end with `Mask`.
 
 For boolean variables, variable names should be adjectives prefixed by `b`.
 
-For list-type variables i.e. TArray, TSet, TSparseArray, variable names should always be plural.
+For list-type variables i.e. `TArray`, `TSet`, `TSparseArray`, variable names should always be plural.
 
-For pair-type variables i.e. TPair, TTupple, variable names should be formatted as follows: 
+For pair-type variables i.e. `TPair`, `TTupple`, variable names should be formatted as follows: 
 `[Singular Key Noun]To[Singular Value Noun]`
 
-For map-type variables i.e. TMap, TGridMap, variable names should be formatted as follows: 
+For map-type variables i.e. `TMap`, `TGridMap`, variable names should be formatted as follows: 
 `[Plural Key Noun]To[Plural Value Noun]`
 
 For variables declared as an iterator for a for each loop, variable names should be the same as the thing they are iterating though, minus plurality, prefixed by `Each`.
