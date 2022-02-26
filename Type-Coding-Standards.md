@@ -15,7 +15,7 @@ class enum EMyEnum : uint8
 
 # Naming
 
-Type names should always be nouns in pascal case and are prefixed by one of the following:
+Type names should always be singular nouns in pascal case and are prefixed by one of the following:
 
 * Template classes are prefixed by `T`.
 * Classes that inherit from `UObject` are prefixed by `U`.
@@ -37,7 +37,9 @@ A type of comment should appear before the definition. Descriptions should be co
 
 * Class comments should describe what the class represents and what it can do.
 * Struct comments should describe what is stored by the struct and any special functionality it has.
-* Enum comments should describe what states 
+* Enum comments should describe what state it represents.
+* Typedef comments should describe how the type is used.
+* Delegate comments should describe what information is broadcast by that type.
 
 ```
 /*
