@@ -1,5 +1,5 @@
 # General Rules
-* **Encapsulation** - Variables that are `public` should be avoided when possible. In most cases, public variables are a sign of spaghetti code and poor encapsulation. If a variable should not either be set or read from outside its class or has restrictions on what values it can have it should be marked as private, and functions should e used for changing its values.
+* **Encapsulation** - Variables that are `public` should be avoided when possible. In most cases, public variables are a sign of spaghetti code and poor encapsulation. If a variable should not either be set or read from outside its class or has restrictions on what values it can have it should be marked as private, and functions should be used for changing its values.
 * **Const** - Variables should be marked as const if possible, but many unreal functions do not accept const variables. 
 * **UProperties** - Variables should always be marked as `UPROPERTY`s if possible.
   * **Categories** - Variables that are visible in the editor or blueprint should always have a category. Sub-categories should be used.
