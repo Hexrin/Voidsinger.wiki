@@ -1,7 +1,7 @@
 # General Rules
 
 * **Encapsulation** - Only mark a function as `public` or `protected` if absolutely necessary. This helps keep classes self-contained and the logic easy to change.
-* **UFUNTIONS** - Functions should always be marked as `UFUNCTION`s if possible.
+* **UFunctions** - Functions should always be marked as `UFUNCTION`s if possible.
   * **Categories** - Functions should always have a category. Sub-categories should be used.
 * **Const** - Always mark a function as const if the logic permits. This can dramatically increase performance.
 * **Success boolean** - If a function can fail at its task it should always return a bool indicating its success. If it returns other values they should be pass-by-references.
