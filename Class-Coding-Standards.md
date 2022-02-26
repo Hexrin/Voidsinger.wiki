@@ -1,6 +1,17 @@
 # Commenting
 
-A class name comment should appear before and after the class definition (in the .h) and before and after the definitions of the class's functions (in the .cpp). The class should be used as the comment.
+## Decription
+
+A class comment should appear before the class definition. Descriptions should be complete sentences
+```
+/*
+ * [Class description - Should explain what this class is used for/does]
+ */
+```
+
+## Class Marker
+
+A class name comment should appear before and after the class definition (in the `.h`) and before and after the definitions of the class's functions (in the .cpp). The class should be used as the comment.
 
 ```
 /* \/ ========= \/ *\
@@ -20,22 +31,21 @@ class VOIDSINGER_API UMyClass : UObject
 
 ```
 
-A class comment should appear before the class definition. Sentence case should be used.
-
-```
-/*
- * [Class description - Should explain what this class is used for/does]
- */
-```
-
-Category comments should appear before and after functions and variables that belong in that category. Use categories to organize functions and variables that work together to complete a certain task. An example could be Voidsong Input Management. If in the .h, a new access specifier should always be placed after a new category starts. Title case should always be used in category comments.
+## Functionality Category Markers
+Category comments should appear before and after groups of functions and variables that all relate to a similar piece of functionality. These category markers should appear in both the `.h` and the `.cpp`. An example could be Voidsong Input Management. If in the .h, a new access specifier should always be placed after a new category starts, and members should be organized such that `public` comes first and then `protected` then `private`. Title case should always be used in category comments.
 
 ```
 /* ------------------- *\     
 \* \/ Category Name \/ */  
 
-[Access Specifier (if in .h)]:
-[Code]                 
+public:
+[Code]
+                
+protected:
+[Code]
+
+private:
+[Code]
 
 /* /\ Category Name /\ *\     
 \* ------------------- */
