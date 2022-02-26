@@ -33,11 +33,15 @@ Type names should always be nouns in pascal case and are prefixed by one of the 
 
 ## Decription
 
-A class comment should appear before the class definition. Descriptions should be complete sentences.
+A type of comment should appear before the definition. Descriptions should be complete sentences.
+
+* Class comments should describe what the class represents and what it can do.
+* Struct comments should describe what is stored by the struct and any special functionality it has.
+* Enum comments should describe what states 
 
 ```
 /*
- * [Class description - Should explain what this is, what it does, and what it stores]
+ * [Type description]
  */
 ```
 
@@ -97,16 +101,4 @@ private:
 
    /* /\ My Category /\ *\     
    \* ----------------- */
-```
-
-Delegate comments should appear above their definition.
-
-```
-//[Description - Explain what information is broadcasted]
-```
-
-Typedef comments should appear above their definition.
-
-```
-///[Description - Explain what kind of information is stored by this type]
 ```
