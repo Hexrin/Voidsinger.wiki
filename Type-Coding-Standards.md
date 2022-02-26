@@ -33,7 +33,7 @@ Type names should always be singular nouns in pascal case and are prefixed by on
 
 ## Decription
 
-A type of comment should appear before the definition. Descriptions should be complete sentences.
+A type comment should appear before the definition. Descriptions should be complete sentences.
 
 * Class comments should describe what the class represents and what it can do.
 * Struct comments should describe what is stored by the struct and any special functionality it has.
