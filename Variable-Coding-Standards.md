@@ -40,7 +40,7 @@ For variables declared as an iterator for a for each loop, variable names should
 * `bool IsDead` - Does not have the `b` prefix. "Is" is a verb.
 * `TArray<AActor*> AimTarget;` - TArray names should be plural.
 * `for(AActor* TargetElement : AimTargets)` - Does not follow the for each iterator naming convention.
-* `TMap<APlayerController*, int> PlayerScores;` - Name dose not indicate that the variable is a map.
+* `TMap<APlayerController*, int> PlayerScores;` - Name does not indicate that the variable is a map.
 * `for(TPair<APlayerController*, int> Score : PlayersToScores)` - Does not indicate that the variable is a pair or an for each iterator.
 
 # Commenting
