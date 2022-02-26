@@ -47,10 +47,9 @@ Examples:
 * `BB_Hawk`
 * `BP_Task_LookAtPlayer`
 
-|--------|--------|
-| **Art Assets** |
 | File Type | Prefix |
 |--------|--------|
+| **Art Assets** |
 | Texture | T |
 | Material | M |
 | Material Instance | MI |
@@ -61,7 +60,6 @@ Examples:
 | Skeletal Mesh | SKM |
 |--------|--------|
 | **Code Assets** |
-| File Type | Prefix |
 |--------|--------|
 | Blueprint | BP |
 | Widget Blueprint | WBP |
@@ -71,8 +69,7 @@ Examples:
 | Enum | E |
 | Structure | F |
 |--------|--------|
-| Design Assets |
-| File Type | Prefix |
+| **Design Assets** |
 |--------|--------|
 | Data Asset | DA |
 | Part Data Asset | PDA |
@@ -81,7 +78,6 @@ Examples:
 | Curve Table | CT |
 |--------|--------|
 | **Sound Assets** |
-| File Type | Prefix |
 |--------|--------|
 | Wave | W |
 | Metasound | MS |
