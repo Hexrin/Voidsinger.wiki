@@ -1,4 +1,4 @@
-## Type 1: Red/Heat Nebula
+# Type 1: Red/Heat Nebula
 ### Summary
 A star system where, upon entry, the player will find the area's background and overlay with a red and orange tint to it. When the player enters a red nebula star system, every 50 seconds a solar wave would begin to warm up. This would be indicated by the screen's red tint overlay getting progressily more prominent over the span of 10 seconds before the solar flare would briefly ignite the star system dealing significant heat damage to every ship in the area
 ### AOE for Star System
