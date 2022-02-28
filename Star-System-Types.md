@@ -16,19 +16,21 @@ A blue nebula would typically cover 5-8 star systems per appearance, as shown th
 Assets - 
 
 ## Type 3: Black/Dark Nebula
-Summary - 
-AOE for Star System- The whole star system
-AOE for Galaxy - A black nebula would typically cover 5-7 star systems per appearance, as shown through a large black amorphous fog being present underneath star system markers
-Assets - 
+### Summary
+### AOE for Star System
+The whole star system
+### AOE for Galaxy
+A black nebula would typically cover 5-7 star systems per appearance, as shown through a large black amorphous fog being present underneath star system markers
+### Assets
 
 ## Type 4: Asteroid Field
-Summary - 
-AOE for Star System- 
-AOE for Galaxy - 
-Assets - 
+### Summary
+### AOE for Star System
+### AOE for Galaxy
+### Assets
 
 ## Type 5: Space Worm
-Summary - 
-AOE for Star System- 
-AOE for Galaxy - A space worm would typically cover 1 star system per appearance
-Assets - 
+### Summary
+### AOE for Star System
+### AOE for Galaxy - A space worm would typically cover 1 star system per appearance, but this wouldn't be visible from the galaxy map prior to its encounter
+### Assets
