@@ -28,14 +28,25 @@ Shops would send individual items. Meaning there would only be 3-4 items spawned
 2. Destroy the space ship.
 
 ## How would the player know its a shop and what items they would get?
+Players would know its a shop based on the shop outline matching the tutorial. 
+
 
 ###  What happens when you attack a shop?
-When you attack the shop the shop stops becoming passive and becomes hostile. It will activate its thrusters as well as the laser its lasers/cannons and attack you. It is the largest ship within the game. It is filled of
+When you attack the shop the shop stops becoming passive and becomes hostile. It will activate its thrusters as well as the laser its lasers/cannons and attack you. It is the largest ship within the game. It is filled of goods that gives the players incentives to destroy the space ship. This space ship gives off pixels as well as the goods it was selling inside. 
+When collected it will say on the top left of the game 
+"Collected (Item)"
+
+
  ### What does the shop look like in the map?
+The shop is a large space ship similar to a tier 10 ship. The tutorial will make it clear that it is a space ship.
+
  What does the Shop Ai look like?
-Shop AI ties back into
- How do the players know the shop is different from a enemy ship?
+Shop AI while passive acts similarly to asteroids. Asteroids are ships that do not move and do not shoot. Shops are the same way when passive, they are stationary waiting to be shopped at your attacked.
+
+ ## How do the players know the shop is different from a enemy ship?
+
  What does the shop UI look like?
+
  
 ## What would programmers need to do to implement this?
 Implement the spawn rate of 12.5% of the shop in each star system.
