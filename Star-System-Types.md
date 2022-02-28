@@ -20,12 +20,13 @@ Overlay effect for the star system's cold-colored hues, a few different nebula c
 
 ## Type 3: Black/Dark Nebula
 ### Summary
-A star system where, upon entry, the player will find the area's background and overlay with a blue and purple tint to it. When the player enters a blue nebula star system, every ~5 seconds a comet will fly past. 
+A star system where, upon entry, the player will find the area to have incredibly dim lighting that's very hard to see through apart from a small circular radius extending from the ship. When ship lasers or cannon shots are fired, they would light up the area from how far and wide they shoot out for. If the player can equip special light parts onto their ship, then the radius of their sight range would increase immensely. Other ships may or may not also have these light parts, but if they/you are obscured enough while you can still see them, then their AI probably won't register you in the area allowing for a sneak attack. However, this can also go the other way around with enemies gaining the drop on you.
 ### AOE for Star System
 The whole star system while you're in it
 ### AOE for Galaxy
 A black nebula would typically cover 5-7 star systems per appearance, as shown through a large black amorphous fog being present underneath star system markers
 ### Assets
+Dark background with subtle faded suns and stars almost piercing through the darkness in the background, light radius effects for ships naturally, individual light radii for light parts, individual light radii for weapon activation, and light part models.
 
 ## Type 4: Asteroid Field
 ### Summary
