@@ -1,8 +1,9 @@
 # **Shop Functionality**
 
 A shop star ship is a core mechanic in the loot based progression system we have. Figure out the functionality of how they work.
+ 
+ ## What is a shop?
 
-### # ** What is a shop?**
 A shop is a star ship that's passive. Within the star ship you are able to buy ship parts and their upgrades. Shops are a key mechanic of progression and are the main way players are incentives to explore and use the combat systems put in place in the game.
 Shops have a 12.5% chance or 1/8 chance to spawn in any star system.
 Upgrades act similarly to blueprints as in you buy it and now you are able to put it on your ship.
