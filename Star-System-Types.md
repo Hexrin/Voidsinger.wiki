@@ -10,14 +10,17 @@ Overlay effect for the star system heating up, overlay effect for the solar flar
 
 ## Type 2: Blue/Cold Nebula
 ### Summary
-A star system where, upon entry, the player will find the area's background and overlay with a red and orange tint to it. When the player enters a red nebula star system, every 50 seconds a solar wave would begin to warm up. This would be indicated by the screen's red tint overlay getting progressively more prominent over the span of 10 seconds before the solar flare would briefly ignite the star system dealing significant heat damage to every ship in the area
+A star system where, upon entry, the player will find the area's background and overlay with a blue and purple tint to it. When the player enters a blue nebula star system, every ~5 seconds a comet will fly past. The comets would fly fairly fast while still being just slow enough for the player to see it and move out of its way. If a comet were to impact the player, their ship will freeze up the area impacted and deal collision damage. If enough comets were to hit the player with them still being alive, their ship would likely be frozen over to the point of all its functions being unavailable. This could also happen to enemy ships being hit by comets.
 ### AOE for Star System
+A given linear length and width across the star system area within a comet's travel route for each comet that goes off at a time
 ### AOE for Galaxy
 A blue nebula would typically cover 5-8 star systems per appearance, as shown through a large blue amorphous fog being present underneath star system markers
 ### Assets
+Overlay effect for the star system's cold-colored hues, a few different nebula cloud models for galaxy map overlays, a couple of different comet models that can interact with ships, a particle effect for the comets of them lightly dissolving as they fly by (not dissolving much though since the dissolve wouldn't be through heat, just through it naturally losing mass in small pieces that fall off), background comets flying along, and planets with brief steaks of light circling them to indicate 'shooting star' comets in their atmospheres.
 
 ## Type 3: Black/Dark Nebula
 ### Summary
+A star system where, upon entry, the player will find the area's background and overlay with a blue and purple tint to it. When the player enters a blue nebula star system, every ~5 seconds a comet will fly past. 
 ### AOE for Star System
 The whole star system while you're in it
 ### AOE for Galaxy
