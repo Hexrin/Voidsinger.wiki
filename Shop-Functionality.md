@@ -22,19 +22,37 @@ Upgrades act similarly to blueprints as in you buy it and now you are able to pu
 * There will always be 3 different blueprints at a time in a shop.
 * Pixels are the main currency to buy blueprints
 
-Would shops sell individual items or rather a collection of items?
-How would the player know its a shop and what items they would get?
+## Would shops sell individual items or rather a collection of items?
+Shops would send individual items. Meaning there would only be 3-4 items spawned in at a time. You have two options to obtain these items 
+1. Buy them with pixels
+2. Destroy the space ship.
+
+## How would the player know its a shop and what items they would get?
 
 ###  What happens when you attack a shop?
-When you attack the shop the shop stops becoming passive and becomes hostile. It will activate its thrusters as well as the laser its lasers/cannons and attack you. 
+When you attack the shop the shop stops becoming passive and becomes hostile. It will activate its thrusters as well as the laser its lasers/cannons and attack you. It is the largest ship within the game. It is filled of
  ### What does the shop look like in the map?
  What does the Shop Ai look like?
 Shop AI ties back into
  How do the players know the shop is different from a enemy ship?
  What does the shop UI look like?
- What would programmers need to do to implement this?
- What would artists need to do to implement this?
-Artists need to create polished UI based on 
+ 
+## What would programmers need to do to implement this?
+Implement the spawn rate of 12.5% of the shop in each star system.
+They would need to implement the tutorial on how to use the shop when they are in proximity to a shop. 
+They need to create a passive AI that switches to hostile based on whether the player attacks or not.
+They need to implement the switch between gameplay and the shop UI.
+Once Items are created must make them functional.
 
+##  What would artists need to do to implement this?
+Artists need to create polished UI based on the design created by the designers. 
+Artists also need to create Icons/logos for each item, if they have questions please let Max know
+Work closely with designers on creation of the shop ship
+
+## Next Steps for Designers?
+Create shop UI
+Create Blueprints and Upgrades and descriptions for them.
+Design how the ship would look
+Create Tutorial.
 
 
