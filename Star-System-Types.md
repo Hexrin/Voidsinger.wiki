@@ -30,13 +30,17 @@ Dark background with subtle faded suns and stars almost piercing through the dar
 
 ## Type 4: Asteroid Field
 ### Summary
+A star system where, upon entry, the player will find a large amount of asteroids covering the area of various shapes and sizes. These asteroids would almost barely move, however they could still be interacted with, as ships can shoot or collide with them. Normal star systems also have asteroids, though they would be far less frequent with around 1-3 in a given star system, whereas in asteroid field star systems there would be a far greater number of them.
 ### AOE for Star System
+
 ### AOE for Galaxy
 An asteroid field would typically cover 4-8 star systems per appearance, as shown through a series of brown and gray speckles being present underneath star system markers
 ### Assets
 
 ## Type 5: Space Worm
 ### Summary
+A star system where, upon entry, the player will find a very large asteroid near the center of the star system with plenty of holes in it. If the player gets close enough, then a long and girthy space worm would emerge opening up its mouth when close enough to the player in an attempt to bite and eat their ship. On the asteroid, there would be holes on the side of the asteroid where the worm would actually emerge from. This would play into how if the player ship were to get far enough from the worm's range while it was emerged from one hole, it would pull its body back into the asteroid before shooting out of another hole a few seconds later that would put it in range to attack the player ship. This means that the worm's AI would have some level of prediction over where around the asteroid the player will be at during a given time, but not enough knowledge to make it completely omnipotent over its location. The worm would primarily seek out the player ship, though it would also attack and eat other ships in the area if they are an easier target in a given moment over the player, since the worm would change its hole location only to follow the player so it eating other ships would be if there's an easier snack in that range. Getting close enough to the asteroid's surface in-between the holes would allow for some temporary safety from the worm, as it wouldn't be flexible enough to reach all the way to the asteroid's surface from its hole. This means the worm would try to reach the player, but would then go back into its hole and wait (unless there are other ships within its hole range, which in that case it will attack those ships until its range is clear of ships before it will return to said hole to wait). It would stay in its hole until the player ship were to enter a hole range again triggering it to shoot out and attack. The worm would be invincible, however dealing a given amount of damage to it would result in it retreating into the asteroid again, and it would stay there for a good period of time (~40 seconds) before emerging again later to attack the player.
 ### AOE for Star System
+A space worm's asteroid takes up ~40% of a star system's space
 ### AOE for Galaxy - A space worm would typically cover 1 star system per appearance, but this wouldn't be visible from the galaxy map prior to its encounter
 ### Assets
