@@ -26,7 +26,7 @@ The whole star system while you're in it
 ### AOE for Galaxy
 A black nebula would typically cover 5-7 star systems per appearance, as shown through a large black amorphous fog being present underneath star system markers
 ### Assets
-Dark background with subtle faded suns and stars almost piercing through the darkness in the background, light radius effects for ships naturally, individual light radii for light parts, individual light radii for weapon activation, and light part models.
+Dark background with subtle faded suns and stars almost piercing through the darkness in the background, a few different nebula cloud models for galaxy map overlays light radius effects for ships naturally, individual light radii for light parts, individual light radii for weapon activation, and light part models.
 
 ## Type 4: Asteroid Field
 ### Summary
@@ -34,8 +34,9 @@ A star system where, upon entry, the player will find a large amount of asteroid
 ### AOE for Star System
 The asteroid mass would cover ~25% of the star system's total space
 ### AOE for Galaxy
-An asteroid field would typically cover 4-8 star systems per appearance, as shown through a series of brown and gray speckles being present underneath star system markers
+An asteroid field would typically cover 4-8 star systems per appearance, as shown through a series of brown and gray speckles being present underneath star system markers in a large blotch or torus
 ### Assets
+A few different asteroid models for the player to interact with, background art of asteroids sprinkling the star system, and a couple of asteroid field and torus art pieces for galaxy map overlays.
 
 ## Type 5: Space Worm
 ### Summary
