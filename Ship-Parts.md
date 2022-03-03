@@ -1,1 +1,9 @@
-###### Bruh
+## Cannons
+
+## Lasers
+
+## Power
+
+## Movement
+
+## Miscellaneous
