@@ -204,5 +204,5 @@ Tooltip:
 
 ### Lantern
 ### Flashlight
-### Reverb
+### Reverber
 ### False Core
