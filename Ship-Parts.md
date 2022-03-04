@@ -103,6 +103,30 @@ Tooltip:
 ## Movement
 ### Standard Thruster
 ### Mini Thruster
+Strength: 3 
+
+Heat Resistance: 10
+
+Pixel Cost: 25
+
+Mass: 8
+
+Heat application rate: 6
+
+Thrust force: 2000
+
+Fuel consumption rate: 1
+
+W/Cold Voidsong: 
+
+W/Heat Voidsong: 
+
+W/Absorb Voidsong: 
+
+W/Disperse Voidsong: 
+
+Tooltip:
+
 ### 
 ### 
 ### 
@@ -178,6 +202,25 @@ Tooltip:
 Status: In-Game
 
 ### Springer
+Strength: 
+
+Heat Resistance: 
+
+Pixel Cost: 
+
+Mass: 
+
+W/Cold Voidsong: 
+
+W/Heat Voidsong: 
+
+W/Absorb Voidsong: 
+
+W/Disperse Voidsong: 
+
+Tooltip:
+
+Status: Designing
 ### Plate
 
 ## Miscellaneous
@@ -201,6 +244,8 @@ W/Absorb Voidsong:
 W/Disperse Voidsong: 
 
 Tooltip:
+
+Status: In-Game
 
 ### Lantern
 ### Flashlight
