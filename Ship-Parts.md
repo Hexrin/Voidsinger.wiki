@@ -71,6 +71,14 @@ Pixel Cost: 1
 
 Mass: 1
 
+W/Cold Voidsong: 
+
+W/Heat Voidsong: 
+
+W/Absorb Voidsong: 
+
+W/Disperse Voidsong: 
+
 Tooltip:
 
 Status: In-Game
@@ -83,6 +91,14 @@ Heat Resistance: 10
 Pixel Cost: 10
 
 Mass: 7
+
+W/Cold Voidsong: 
+
+W/Heat Voidsong: 
+
+W/Absorb Voidsong: 
+
+W/Disperse Voidsong: 
 
 Tooltip:
 
@@ -102,6 +118,14 @@ Special Info: Reflects lasers
 Percent Reflected: 0.9 (90%)
 
 Percent Absorbed: 0.00001 (0.001%)
+
+W/Cold Voidsong: 
+
+W/Heat Voidsong: 
+
+W/Absorb Voidsong: 
+
+W/Disperse Voidsong: 
 
 Tooltip: 
 
