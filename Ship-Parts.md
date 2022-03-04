@@ -43,14 +43,60 @@ Status: In-Game
 ## Missiles
 ### Heat-Seeking
 ### Motion-Sensor
-### 
-### 
+### Triple
+### EMP
 ### 
 
-## Power
-### 
-### 
-### 
+## Resources
+### Solar Panel
+Strength: 1
+
+Heat Resistance: 2
+
+Pixel Cost: 15
+
+Mass: 12
+
+Electricity Production Rate: 0.25
+
+W/Cold Voidsong: 
+
+W/Heat Voidsong: 
+
+W/Absorb Voidsong: 
+
+W/Disperse Voidsong: 
+
+Tooltip: 
+
+### Fuel Container
+### Ammo Manufacturer
+Strength: 5
+
+Heat Resistance: 5
+
+Pixel Cost: 50
+
+Mass: 9
+
+Ammo production rate: 1
+
+Electricity consumption rate: 1.5
+
+Explosion radius: 4
+
+Special info: Explodes when destroyed (which is why it has an explosion radius)
+
+W/Cold Voidsong: 
+
+W/Heat Voidsong: 
+
+W/Absorb Voidsong: 
+
+W/Disperse Voidsong: 
+
+Tooltip:
+
 ### 
 ### 
 
@@ -136,7 +182,27 @@ Status: In-Game
 
 ## Miscellaneous
 ### Core
+Strength: 7
+
+Heat Resistance: 7
+
+Pixel Cost: 0
+
+Mass: 75
+
+Special info: You die when this is destroyed
+
+W/Cold Voidsong: 
+
+W/Heat Voidsong: 
+
+W/Absorb Voidsong: 
+
+W/Disperse Voidsong: 
+
+Tooltip:
+
 ### Lantern
 ### Flashlight
-### 
-### 
+### Reverb
+### False Core
