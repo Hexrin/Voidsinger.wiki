@@ -2,7 +2,8 @@ Here is what each star system must have in order to be considered a star system:
 1.Enemy Ships
 2. Asteroid ships
 3. 12.5% Chance of a shop
-4. 
+
+Procedural Generation Rules
 
 Enemy Ships Spawn: 
 
