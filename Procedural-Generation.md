@@ -4,5 +4,6 @@ Here is what each star system must have in order to be considered a star system:
 3. 12.5% Chance of a shop
 4. 
 
+Enemy Ships Spawn: 
 
-https://docs.google.com/spreadsheets/d/1CLMStX93vaom7ItlaYkUHVme3bbXIvxc_5ukzq_8b6k/edit#gid=0 
+[Enemy ship pixel list](https://docs.google.com/spreadsheets/d/1CLMStX93vaom7ItlaYkUHVme3bbXIvxc_5ukzq_8b6k/edit#gid=0)
