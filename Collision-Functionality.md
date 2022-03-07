@@ -1,53 +1,53 @@
-##How does each ship part work with void songs?
-###Standard Cannon
+## How does each ship part work with void songs?
+### Standard Cannon
 
-###Cluster Cannon
+### Cluster Cannon
 
-###Standard Laser
+### Standard Laser
 
-###Giga Laser
+### Giga Laser
 
-###Triple Laser
+### Triple Laser
 
-###Rail Laser
+### Rail Laser
 
-###Heat-Seeking Missile
+### Heat-Seeking Missile
 
-###Motion Sensor Missile
+### Motion Sensor Missile
 
-###Triple Missile
+### Triple Missile
 
-###EMP Missile
+### EMP Missile
 
-###Solar Panel
+### Solar Panel
 
-###Fuel Container
+### Fuel Container
 
-###Ammo Manufacturer
+### Ammo Manufacturer
 
-###Standard Thruster
+### Standard Thruster
 
-###Mini Thruster
+### Mini Thruster
 
-###Hull
+### Hull
 
-###Armor
+### Armor
 
-###Mirror
+### Mirror
 
-###Springer
+### Springer
 
-###Plate
+### Plate
 
-###Core
+### Core
 
-###Lantern
+### Lantern
 
-###Flashlight
+### Flashlight
 
-###Reverber
+### Reverber
 
-###False Core
+### False Core
 
 ##What does collision look like in our game?
 
