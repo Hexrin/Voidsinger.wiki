@@ -45,7 +45,7 @@ A function comment should appear before the declaration and the definition of a 
  * @param [Parameter Name] - [Parameter description - Describe what this parameter is used for]
  * @param [Parameter 2 Name] - [Parameter 2 description]
  *
- * @return - [Return description - Describe what is returned]
+ * @return [Return description - Describe what is returned]
  */
 ```
 
