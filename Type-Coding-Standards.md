@@ -42,7 +42,7 @@ A type comment should appear before the definition. Descriptions should be compl
 * Delegate comments should describe what information is broadcast by that type.
 
 ```
-/*
+/**
  * [Type description]
  */
 ```
