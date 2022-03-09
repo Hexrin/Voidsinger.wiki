@@ -11,7 +11,7 @@ A type comment should appear before the definition. Descriptions should be compl
 * Delegate comments should describe what information is broadcast by that type.
 
 ```
-/*
+/**
  * [Type description]
  */
 ```
@@ -82,7 +82,7 @@ For more on commenting see [Commenting Standards](https://github.com/Hexrin/Void
 A function comment should appear before the declaration and the definition of a function. Use Javadoc formatting for all function comments. Add a @param for each parameter. Add @return if a value is returned. Use title case for the parameter names, and descriptions should be complete sentences.
 
 ```
-/*
+/**
  * [Function description - Say what the function does, not when this function is called]
  *
  * @param [Parameter Name] - [Parameter description - Describe what this parameter is used for]
