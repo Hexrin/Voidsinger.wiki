@@ -27,9 +27,13 @@ Here is what each star system must have in order to be considered a star system:
 
 ## Enemy Ships
 Enemy Ships are determined by tiers: 
-Similarly to have tiers spawn 
+The star system tiers are the difficulty levels. 
+Both quantity and quality of ships is listed below: (quality refers to the ships designs difficulty).
+[Enemy Ship/Asteroid spawning rules](https://docs.google.com/spreadsheets/d/10Izwd8WlndEo6bmN-ZJPR1ENZKvHQl0Y9NKrp9n2AZs/edit?usp=sharing)
 
-Procedural Generation Rules
+
+
+Procedural Generation Rules  
 
 Enemy Ships Spawn: 
 
