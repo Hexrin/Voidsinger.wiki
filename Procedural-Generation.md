@@ -30,7 +30,7 @@ Enemy Ships are determined by tiers:
 The star system tiers are the difficulty levels. 
 Both quantity and quality of ships is listed below: (quality refers to the ships designs difficulty).
 [Enemy Ship/Asteroid spawning rules](https://docs.google.com/spreadsheets/d/10Izwd8WlndEo6bmN-ZJPR1ENZKvHQl0Y9NKrp9n2AZs/edit?usp=sharing)
-
+Ranges can be changed. For reference of what ships will spawn where  
 
 
 Procedural Generation Rules  
