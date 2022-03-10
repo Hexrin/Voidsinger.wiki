@@ -1,6 +1,10 @@
 **Map Procedural Generation:**
 
-What to Program: 
+# What to Program: 
+Enemy Star Ships tiers and spawn rates
+How the game is affected by the 4 different events
+How procedural generation of the map works
+Shop Functionality/Spawn Rate
 
 # Star System Map: 
 The star system map is randomized for each players game. This is done to make players game feel unique while also have them have a similar experience. 
