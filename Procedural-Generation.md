@@ -32,9 +32,24 @@ Both quantity and quality of ships is listed below: (quality refers to the ships
 [Enemy Ship/Asteroid spawning rules](https://docs.google.com/spreadsheets/d/10Izwd8WlndEo6bmN-ZJPR1ENZKvHQl0Y9NKrp9n2AZs/edit?usp=sharing)
 Ranges can be changed. For reference of what ships will spawn where  
 
+## Asteroids
+Asteroids are a key way to extract pixels
+Asteroids are a stationary ship that are used in "combat", but its really a way to extract them. 
+To see the different ranges of how many asteroids can spawn in each star system see the link above in Enemy Ships. 
 
-Procedural Generation Rules  
+The only outlier for asteroids is the asteroid field event for more information on what that is see:[Star System Types and Events](https://github.com/Hexrin/Voidsinger/wiki/Star-System-Types-Evemts) (See Asteroid Field)
+In the asteroid field since star system tier does not affect the tier, here's how asteroid spawns work:
+* Difficulty isn't affected
+* There is a range of 8-13 Asteroids per asteroid field event
+* There are no enemy ships in enemy ship.
 
-Enemy Ships Spawn: 
+## Shops:
+While shops are still considered a starship their spawning is not a range its a percentage.
+ There is a 12.5% chance of a shop spawning in any given star system **THAT DOESN'T HAVE AN EVENT GOING ON**
+for more information on what a shop see:[Shop Functionality](https://github.com/Hexrin/Voidsinger/wiki/Shop-Functionality)
 
-[Enemy ship pixel list](https://docs.google.com/spreadsheets/d/1CLMStX93vaom7ItlaYkUHVme3bbXIvxc_5ukzq_8b6k/edit#gid=0)
+
+## Procedural Generation Rules: 
+Procedural Generation is generally based on ranges. The only reason is based on percentage chance would be the implementation of the shop.
+Follow the ranges and each range should have the same percentage of spawning for example if a star ship in tier one has a spawn rate of with 8, 9, or 10 then the range is 8-10. (meaning that to get 8 star ships in a star system there would be a 33% chance).
+
